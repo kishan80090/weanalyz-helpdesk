@@ -13,7 +13,7 @@ export default function App(){
   const [activeId, setActiveId] = useState(tickets[0].id);
   const [query, setQuery] = useState('');
   const customViews = ['My Open', 'Escalations'];
-
+  
   const filtered = useMemo(()=>{
     if(!query) return tickets;
     const q = query.toLowerCase();
